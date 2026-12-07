@@ -1,0 +1,63 @@
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 290px;
+    display: flex;
+    flex-direction: column;      
+    gap: 12px;
+    background: #F5F5F5;
+    z-index: 20;
+}
+
+.sidebar__logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 37px;
+    height: 69px;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.sidebar__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar__item {
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 9px 30px;
+    cursor: pointer;
+    color: #11253D;
+    font-size: 20px;
+    line-height: 100%;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+
+.sidebar__item--active {
+    background: #ffffff;
+}
+
+@media (max-width: 900px) {
+    .sidebar {
+        max-width: fit-content;
+    }
+
+    .sidebar__item {
+        padding: 9px;
+    }
+}
+
+@media (max-width: 640px) {
+    .app .sidebar {         
+        display: none;
+    }
+
+}

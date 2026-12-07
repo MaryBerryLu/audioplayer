@@ -5,7 +5,7 @@ const authenticate = (req, res, next) => {
   const token = req.headers.authorization?.split(" ")[1];
 
   if (!token) {
-    return res.status(403).json({ message: "доступ запрещен" });
+    return res.status(401).json({ message: "доступ запрещен" });
   }
 
   try {
@@ -13,7 +13,7 @@ const authenticate = (req, res, next) => {
     req.user = decoded;
     next();
   } catch (error) {
-    return res.status(400).json({ message: "токен некорректный" });
+    return res.status(401).json({ message: "токен некорректный" });
   }
 };
 

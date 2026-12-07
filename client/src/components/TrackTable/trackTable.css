@@ -1,0 +1,185 @@
+.track-table__fav {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #AAAAAA;                     
+    display: flex;
+    padding: 4px;
+    width: 24px;
+    height: 24px;
+}
+
+.track-table__fav--active {
+    color: #FC6D3E;                    
+}
+
+.track-table__h {
+    font-size: 30px;
+    line-height: 100%;
+    color: #11253D;
+    margin: 0;
+    margin-bottom: 22px;
+}
+
+.track-table__table {
+    width: 100%;
+    text-align: left;
+    border-spacing: 0;
+}
+
+.track-table__table thead {
+    font-size: 12px;
+    line-height: 12px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: #A4A4A4;
+    height: 32px;
+
+}
+
+.track-table__th,
+.track-table__td {
+    padding: 8px;
+    border-bottom: 1px solid #E8E8E8;
+}
+
+.track-table thead th:nth-child(1) {
+    width: 40px;
+}
+.track-table thead th:nth-child(2) {
+    min-width: 300px;
+}
+.track-table thead th:nth-child(3) {
+    width: 262px;
+}
+.track-table__td:nth-child(3) {
+    font-size: 14px;
+    line-height: 12px;
+    letter-spacing: 0.01em;
+    color: #171717;
+}
+.track-table thead th:nth-child(4) {
+    width: 239px;
+}
+.track-table__td:nth-child(4) {
+    font-size: 14px;
+    line-height: 12px;
+    letter-spacing: 0.01em;
+    color: #AAAAAA;
+}
+.track-table thead th:nth-child(5) {
+    width: 99px;
+}
+
+.track-table__date-row {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.track-table__td--num {
+    padding: 32px 10px;
+}
+
+.track-table__track {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.track-table__avatar {
+    width: 60px;
+    height: 60px;
+}
+
+.track-table__names {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.track-table__title {
+    font-size: 14px;
+    line-height: 12px;
+    letter-spacing: 0.01em;
+    color: #171717;
+}
+
+.track-table__artist {
+    font-size: 12px;
+    line-height: 12px;
+    letter-spacing: 0.01em;
+    color: #AAAAAA;
+}
+
+.track-table__duration-row {
+    display: flex;
+    gap: 23px;
+    align-items: center;
+}
+
+.track-table__dots {
+    background: none;
+    border: none;
+    display: flex;
+}
+
+.track-table__row--clickable {
+  cursor: pointer;
+}
+.track-table__row--clickable:hover {
+  background: #fafafa;
+}
+
+@media (max-width: 640px) {
+    .track-table thead {
+        display: none;
+    }
+
+    .track-table__table {
+        padding: 0 16px;
+    }
+
+    .track-table__td--num,
+    .track-table__td--album,
+    .track-table__td--date {
+        display: none;
+    }
+
+    .track-table tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .track-table__h {
+        display: none;
+    }
+
+    .track-table tr {
+        background-color: #fff;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .track-table td {
+        padding: 0;
+    }
+
+    .track-table__td:nth-child(3),
+    .track-table__td:nth-child(4),
+    .track-table__td:nth-child(6) {
+        display: none;
+    }
+
+    .track-table__td:nth-child(7) {
+        margin: auto 10px;
+        border: none;
+    }
+
+    .track-table__td:nth-child(5) {
+        margin: auto 0 auto auto;
+        border: none;
+    }
+}

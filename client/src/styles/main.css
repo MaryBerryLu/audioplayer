@@ -1,0 +1,66 @@
+@font-face {
+    font-family: 'Actor';
+    src: url('../fonts/Actor-Regular.woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: 'Actor', Arial, sans-serif;
+    width: 100%;
+    margin: 0;
+}
+
+button,
+input {
+    font: inherit;   
+}
+
+.logo,
+.mobile-nav {
+    display: none;
+}
+
+
+
+@media (max-width: 640px) {
+    .app {
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+
+    .logo {
+        display: block;
+        align-self: center;
+        width: 168px;
+        height: 30px;
+    }
+
+    .mobile-nav {
+        display: flex;
+        margin: 12px 0;
+        justify-content: space-between;
+        margin: 0 23px 20px 14px;
+    }
+
+    .mobile-nav__btn {
+        padding: 16px;
+        border: none;
+        border-radius: 30px;
+        background: #fff;
+        font: inherit;
+        cursor: pointer;
+        font-size: 14px;
+        line-height: 12px;
+        width: fit-content;
+
+    }
+
+    .mobile-nav__btn--active {
+        background: #FC6D3E;
+        color: #fff;
+    }
+}
